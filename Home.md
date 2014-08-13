@@ -14,7 +14,7 @@
 3. The name of the saved file shall be the name of the contact person.
 4. The file shall be encrypted, the name shall be obfuscated.
 5. The editor shall provide minimal fields:
-* Name, Surname
+** Name, Surname
 * Email
 * Phone
 * Address
