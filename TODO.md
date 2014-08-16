@@ -1,0 +1,1 @@
+* I've added SharpBox to the project using "Manage NuGet Packages" for the HOP solution. The question is what the run-time instance of the application will require? Most likely it will be some SharpBox library, but the question where to find it. Once it's found, it should be added to the deployment of the final application.
