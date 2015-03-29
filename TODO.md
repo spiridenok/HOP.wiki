@@ -6,3 +6,4 @@ Because of item #3 (padding of decrypted files) the tool can not be used for all
 
 * Currently the token is located in a regular text file in some hardcoded directory. This file should be built into the application for security reasons.
 * Make Name encoding more robust for different possible names like with underscores, spaces, Cyrillic letters and symbols, etc. 
+* !!! Currently decryption is outside of StorageObject. The whole system should use StorageObject as much as possible and not use any regular strings anymore.
