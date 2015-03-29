@@ -5,4 +5,4 @@
 Because of item #3 (padding of decrypted files) the tool can not be used for all file types. For example Excel considers decrypted files to be broken, but is able to repair document to its original form. So for every new file type used by the tool it must be explicitly verified if the tool can handle this new type (by for example adding appropriate test cases)!
 
 * Currently the token is located in a regular text file in some hardcoded directory. This file should be built into the application for security reasons.
-* After commit https://github.com/spiridenok/HOP/commit/591c4a7557047a53b527167bff64138ae5b644cf Storage test cases got broken. They have to be fixed later.
+* Make Name encoding more robust for different possible names like with underscores, spaces, Cyrillic letters and symbols, etc. 
