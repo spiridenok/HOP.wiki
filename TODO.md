@@ -3,3 +3,5 @@
 * Currently as the result of the encryption algo, the decrypted files get some padding zeros at the end. This seems to be not a problem for most of the file types (which seem to ignore zeros at the end of a file). However because of that some other file types might be broken. At this moment I could not find how to get rid of these file in a reliable way not breaking other file types. A possible solution could be to switch to other encryption algo that does not use padding (is there any?).
 
 Because of item #3 (padding of decrypted files) the tool can not be used for all file types. For example Excel considers decrypted files to be broken, but is able to repair document to its original form. So for every new file type used by the tool it must be explicitly verified if the tool can handle this new type (by for example adding appropriate test cases)!
+
+* Currently the token is located in a regular text file in some hardcoded directory. This file should be built into the application for security reasons.
